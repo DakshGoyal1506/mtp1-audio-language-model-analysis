@@ -1,0 +1,7 @@
+model_id: Qwen/Qwen2.5-Omni-7B
+device: cuda
+mmau_root: ${MMAU_ROOT}
+data_file: ${MMAU_JSON}
+output: ${MTP1_ROOT}/outputs/predictions_qwen_mmau.json
+lang: en
+max_new_tokens: 256

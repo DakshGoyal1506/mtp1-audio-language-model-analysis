@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the MTP-1 repository record or associated thesis."
+title: "MTP-1: DeSTA2.5-Audio Large Audio-Language Model Analysis"
+version: "0.1.0"
+type: software
+authors:
+  - family-names: "Goyal"
+    given-names: "Daksh"
+abstract: "Research code for MTP-1 experiments on DeSTA2.5-Audio, MMAU/MMAR evaluation, multilingual prompt transfer, decoder behavior, Q-Former scaling, encoder compatibility, and baseline comparisons."
+license: "MIT"
+repository-code: "LOCAL-ONLY-UNTIL-PUBLISHED"

@@ -1,0 +1,11 @@
+paths:
+  mtp1_root: ${MTP1_ROOT}
+  data_root: ${MTP1_DATA_ROOT}
+  mmau_root: ${MMAU_ROOT}
+  mmar_root: ${MMAR_ROOT}
+  mmau_json: ${MMAU_JSON}
+  mmar_json: ${MMAR_JSON}
+  whisper_weights: ${WHISPER_WEIGHTS}
+  qformer_weights: ${QFORMER_WEIGHTS}
+  hf_home: ${HF_HOME}
+  output_root: ${MTP1_ROOT}/outputs

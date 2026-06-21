@@ -1,0 +1,1 @@
+{"messages":[{"role":"system","content":"You are a helpful assistant."},{"role":"user","content":"Describe the audio. <|AUDIO|>","audios":[{"audio":"audio/sample.wav","text":"synthetic placeholder"}]}],"response":"A short synthetic example response."}

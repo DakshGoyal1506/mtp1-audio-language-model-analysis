@@ -1,0 +1,17 @@
+torch
+transformers
+accelerate
+datasets
+numpy
+pandas
+pyyaml
+tqdm
+librosa
+soundfile
+torchaudio
+pytorch-lightning
+hydra-core
+omegaconf
+sentencepiece
+safetensors
+google-generativeai

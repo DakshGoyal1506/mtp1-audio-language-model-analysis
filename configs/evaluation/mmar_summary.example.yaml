@@ -1,0 +1,4 @@
+input_predictions: ${MTP1_ROOT}/outputs/predictions_mtp1_mmar.json
+benchmark_json: ${MMAR_JSON}
+task: mmar
+note: "Use only against a locally available benchmark file."

@@ -1,0 +1,7 @@
+model_id: DeSTA-ntu/DeSTA2.5-Audio-Llama-3.1-8B
+device: cuda
+mmau_root: ${MMAU_ROOT}
+data_file: ${MMAU_JSON}
+output: ${MTP1_ROOT}/outputs/predictions_mtp1_mmau.json
+lang: en
+max_new_tokens: 128

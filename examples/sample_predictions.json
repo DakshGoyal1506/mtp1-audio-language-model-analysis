@@ -1,0 +1,24 @@
+[
+  {
+    "id": "sample-001",
+    "question": "What is the most likely audio event?",
+    "choices": ["rain", "applause", "car horn", "birdsong"],
+    "answer": "rain",
+    "model_prediction": "rain",
+    "model_output": "A",
+    "task": "sound",
+    "difficulty": "easy",
+    "category": "Reasoning"
+  },
+  {
+    "id": "sample-002",
+    "question": "Which option best matches the spoken content?",
+    "choices": ["greeting", "weather report", "music request", "alarm"],
+    "answer": "greeting",
+    "model_prediction": "greeting",
+    "model_output": "A",
+    "task": "speech",
+    "difficulty": "medium",
+    "category": "Information Extraction"
+  }
+]
