@@ -8,4 +8,4 @@ authors:
     given-names: "Daksh"
 abstract: "Research code for MTP-1 experiments on DeSTA2.5-Audio, MMAU/MMAR evaluation, multilingual prompt transfer, decoder behavior, Q-Former scaling, encoder compatibility, and baseline comparisons."
 license: "MIT"
-repository-code: "LOCAL-ONLY-UNTIL-PUBLISHED"
+repository-code: "https://github.com/<your-username>/mtp1-audio-language-model-analysis"
